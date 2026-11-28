@@ -1,0 +1,11 @@
+{
+  "name": "fabrica-web",
+  "private": true,
+  "description": "Web estática con las seis demos de la Fábrica",
+  "type": "module",
+  "scripts": {
+    "dev": "npx --yes serve@14.2.4 -l 3000 .",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "engines": { "node": ">=20" }
+}
