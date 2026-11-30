@@ -213,9 +213,9 @@ h1 {
 .m.reservada { fill: none; stroke: var(--mesa-crema); stroke-dasharray: 5 4; }
 
 /* Importes (antes Presupuestín): blanco frío, tinta azul y sello rojo */
-[data-tema="presupuestin"] .fondo { fill: #DCE4EE; }
-.escaparate[data-tema="presupuestin"] .rotulo { color: var(--presu-tinta); background: linear-gradient(transparent, #DCE4EE 35%); }
-.escaparate[data-tema="presupuestin"] .nombre { font-family: "Newsreader", Georgia, serif; font-weight: 600; font-size: 1.6rem; }
+[data-tema="importes"] .fondo { fill: #DCE4EE; }
+.escaparate[data-tema="importes"] .rotulo { color: var(--presu-tinta); background: linear-gradient(transparent, #DCE4EE 35%); }
+.escaparate[data-tema="importes"] .nombre { font-family: "Newsreader", Georgia, serif; font-weight: 600; font-size: 1.6rem; }
 .hoja { fill: var(--presu-fondo); stroke: #C9D4E3; }
 .tinta { fill: var(--presu-tinta); }
 .tinta-suave { fill: #8CA0C8; }
@@ -289,7 +289,7 @@ h2 { font-size: clamp(1.75rem, 3.4vw, 2.75rem); letter-spacing: -.025em; line-he
 .demo[data-tema="radar"] .demo-nombre { color: var(--radar-fondo); border-color: var(--radar-acento); }
 .demo[data-tema="gymos"] .demo-nombre { font-family: "Barlow Condensed", var(--letra); font-size: clamp(2.6rem, 5.6vw, 4.25rem); letter-spacing: 0; color: var(--gymos-fondo); border-color: var(--gymos-naranja); }
 .demo[data-tema="mesa"] .demo-nombre { font-family: "Newsreader", Georgia, serif; font-style: italic; font-weight: 500; color: var(--mesa-fondo); border-color: var(--mesa-oliva); }
-.demo[data-tema="presupuestin"] .demo-nombre { font-family: "Newsreader", Georgia, serif; font-weight: 600; color: var(--presu-tinta); border-color: var(--presu-sello); }
+.demo[data-tema="importes"] .demo-nombre { font-family: "Newsreader", Georgia, serif; font-weight: 600; color: var(--presu-tinta); border-color: var(--presu-sello); }
 .demo[data-tema="libreta"] .demo-nombre { font-family: "Caveat", cursive; font-weight: 600; font-size: clamp(2.6rem, 5.4vw, 4rem); letter-spacing: 0; color: var(--libreta-grafito); border-color: var(--libreta-margen); }
 
 .boton {

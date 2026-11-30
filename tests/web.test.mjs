@@ -14,7 +14,7 @@ function leerConfig() {
   return contexto.window.FABRICA;
 }
 
-const IDS = ["recepcion", "radar", "gymos", "mesa", "presupuestin", "libreta"];
+const IDS = ["recepcion", "radar", "gymos", "mesa", "importes", "libreta"];
 
 test("config.js define las seis demos y nada más", () => {
   const config = leerConfig();

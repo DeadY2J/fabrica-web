@@ -20,9 +20,9 @@ window.FABRICA = {
       demo: "https://mesa-sigma-three.vercel.app", // [URL_DEMO_MESA]
       codigo: "https://github.com/DeadY2J/mesa",
     },
-    presupuestin: {
-      demo: "https://presupuestin.vercel.app", // [URL_DEMO_PRESUPUESTIN] Importes: el repo y la URL conservan el nombre antiguo
-      codigo: "https://github.com/DeadY2J/presupuestin",
+    importes: {
+      demo: "https://importes.vercel.app", // [URL_DEMO_IMPORTES]
+      codigo: "https://github.com/DeadY2J/importes",
     },
     libreta: {
       demo: "https://libreta-mu.vercel.app", // [URL_DEMO_LIBRETA]
