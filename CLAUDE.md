@@ -1,7 +1,7 @@
 # Fábrica · web
 
 Proyecto de Jorge Lamelas: escaparate público de las seis demos de la Fábrica (Recepción 24/7, Radar Pyme, GymOS,
-Mesa, Presupuestín y Libreta). Web estática sin dependencias.
+Mesa, Importes y Libreta). Web estática sin dependencias.
 
 ## Comandos
 - `npm run dev`: http://localhost:3000
