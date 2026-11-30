@@ -5,27 +5,27 @@
 window.FABRICA = {
   demos: {
     recepcion: {
-      demo: "", // [URL_DEMO_RECEPCION]
+      demo: "https://recepcion-24-7.vercel.app", // [URL_DEMO_RECEPCION]
       codigo: "https://github.com/DeadY2J/recepcion-24-7",
     },
     radar: {
-      demo: "", // [URL_DEMO_RADAR]
+      demo: "https://radar-pyme.vercel.app", // [URL_DEMO_RADAR]
       codigo: "https://github.com/DeadY2J/radar-pyme",
     },
     gymos: {
-      demo: "", // [URL_DEMO_GYMOS]
+      demo: "https://gymos-virid-pi.vercel.app", // [URL_DEMO_GYMOS]
       codigo: "https://github.com/DeadY2J/gymos",
     },
     mesa: {
-      demo: "", // [URL_DEMO_MESA]
+      demo: "https://mesa-sigma-three.vercel.app", // [URL_DEMO_MESA]
       codigo: "https://github.com/DeadY2J/mesa",
     },
     presupuestin: {
-      demo: "", // [URL_DEMO_PRESUPUESTIN]
+      demo: "https://presupuestin.vercel.app", // [URL_DEMO_PRESUPUESTIN]
       codigo: "https://github.com/DeadY2J/presupuestin",
     },
     libreta: {
-      demo: "", // [URL_DEMO_LIBRETA]
+      demo: "https://libreta-mu.vercel.app", // [URL_DEMO_LIBRETA]
       codigo: "https://github.com/DeadY2J/libreta",
     },
   },
