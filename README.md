@@ -1,7 +1,7 @@
 # Fábrica web
 
 Web estática con las seis demos de la Fábrica de software para pymes de Latinoamérica:
-Recepción 24/7, Radar Pyme, GymOS, Mesa, Presupuestín y Libreta.
+Recepción 24/7, Radar Pyme, GymOS, Mesa, Importes y Libreta.
 
 HTML, CSS y un poco de JavaScript, sin dependencias ni paso de compilación.
 

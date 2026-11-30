@@ -21,7 +21,7 @@ window.FABRICA = {
       codigo: "https://github.com/DeadY2J/mesa",
     },
     presupuestin: {
-      demo: "https://presupuestin.vercel.app", // [URL_DEMO_PRESUPUESTIN]
+      demo: "https://presupuestin.vercel.app", // [URL_DEMO_PRESUPUESTIN] Importes: el repo y la URL conservan el nombre antiguo
       codigo: "https://github.com/DeadY2J/presupuestin",
     },
     libreta: {

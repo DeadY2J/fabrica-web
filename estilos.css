@@ -212,7 +212,7 @@ h1 {
 .m.ocupada { fill: var(--mesa-crema); stroke: var(--mesa-crema); }
 .m.reservada { fill: none; stroke: var(--mesa-crema); stroke-dasharray: 5 4; }
 
-/* Presupuestín: blanco frío, tinta azul y sello rojo */
+/* Importes (antes Presupuestín): blanco frío, tinta azul y sello rojo */
 [data-tema="presupuestin"] .fondo { fill: #DCE4EE; }
 .escaparate[data-tema="presupuestin"] .rotulo { color: var(--presu-tinta); background: linear-gradient(transparent, #DCE4EE 35%); }
 .escaparate[data-tema="presupuestin"] .nombre { font-family: "Newsreader", Georgia, serif; font-weight: 600; font-size: 1.6rem; }
@@ -281,6 +281,7 @@ h2 { font-size: clamp(1.75rem, 3.4vw, 2.75rem); letter-spacing: -.025em; line-he
 .demo-cuerpo { display: grid; gap: .85rem; max-width: 38rem; }
 .demo-para { font-weight: 600; }
 .demo-momento { color: var(--tinta-suave); }
+.demo-lema { font-style: italic; color: var(--tinta-suave); }
 .demo-acciones { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1.5rem; margin-top: .4rem; }
 
 /* Cada nombre de demo lleva la letra y el color de su app */
