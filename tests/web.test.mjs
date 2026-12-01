@@ -68,3 +68,32 @@ test("textos en español neutro: sin voseo ni modismos regionales", () => {
   ];
   for (const patron of prohibidas) assert.doesNotMatch(visible, patron, `texto no neutro: ${patron}`);
 });
+
+test("los escaparates son una lista real de enlaces (sin roles ARIA que borren el rol de enlace)", () => {
+  assert.match(html, /<ul class="escaparates">/);
+  assert.equal((html.match(/<li class="local"><a class="escaparate/g) ?? []).length, IDS.length);
+  assert.doesNotMatch(html, /role="listitem"/);
+});
+
+test("etiquetas para compartir (Open Graph) con imagen de 1200×630", () => {
+  for (const prop of ["og:title", "og:description", "og:url", "og:image", "og:image:alt"]) {
+    assert.match(html, new RegExp(`<meta property="${prop}" content="[^"]+">`), `falta ${prop}`);
+  }
+  const png = readFileSync(new URL("../og.png", import.meta.url));
+  assert.equal(png.readUInt32BE(16), 1200);
+  assert.equal(png.readUInt32BE(20), 630);
+});
+
+test("fuentes alojadas en el sitio: la CSP no abre dominios externos y los archivos existen", () => {
+  assert.doesNotMatch(html, /fonts\.googleapis|fonts\.gstatic/);
+  for (const [, ruta] of css.matchAll(/url\("(fuentes\/[^"]+)"\)/g)) {
+    assert.ok(readFileSync(new URL(`../${ruta}`, import.meta.url)).length > 0, `falta ${ruta}`);
+  }
+});
+
+test("vercel.json envía las cabeceras de seguridad", () => {
+  const vercel = JSON.parse(readFileSync(new URL("../vercel.json", import.meta.url), "utf8"));
+  const cabeceras = Object.fromEntries(vercel.headers[0].headers.map((h) => [h.key, h.value]));
+  assert.match(cabeceras["Content-Security-Policy"], /frame-ancestors 'none'/);
+  assert.equal(cabeceras["X-Content-Type-Options"], "nosniff");
+});

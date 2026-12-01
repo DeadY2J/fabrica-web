@@ -39,18 +39,17 @@
     enlace.textContent = "Demo en preparación";
   });
 
-  // Botón de contacto.
-  var contacto = document.querySelector("[data-contacto]");
-  if (contacto) {
-    var urlContacto = urlSegura(config.contacto && config.contacto.url);
+  // Enlaces de contacto (cabecera y pie). Sin URL en la config, no aparecen.
+  var urlContacto = urlSegura(config.contacto && config.contacto.url);
+  document.querySelectorAll("[data-contacto]").forEach(function (contacto) {
     if (urlContacto) {
       contacto.setAttribute("href", urlContacto);
-      contacto.textContent = (config.contacto && config.contacto.texto) || "Escríbeme";
+      contacto.textContent = contacto.getAttribute("data-texto") || (config.contacto && config.contacto.texto) || "Escríbeme";
       contacto.hidden = false;
     } else {
       contacto.hidden = true;
     }
-  }
+  });
 
   // El escaparate que tiene el ratón o el foco se abre; los demás se estrechan (solo en pantallas anchas, ver CSS).
   var escaparates = document.querySelectorAll(".escaparate");
