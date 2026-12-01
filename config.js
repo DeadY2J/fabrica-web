@@ -32,7 +32,7 @@ window.FABRICA = {
   contacto: {
     // Enlace completo, por ejemplo https://wa.me/34600000000 o https://www.linkedin.com/in/usuario
     // Vacío = el botón de contacto no aparece.
-    url: "", // [URL_CONTACTO]
+    url: "https://www.linkedin.com/in/jorge-jacinto-lamelas-godoy-280a8b43",
     texto: "Escríbeme",
   },
 };
